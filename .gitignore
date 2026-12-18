@@ -27,3 +27,4 @@ data/smoking_db.sqlite
 .coverage
 .pytest_cache
 .dockerignore
+screenshots/Captura*
